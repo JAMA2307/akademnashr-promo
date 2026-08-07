@@ -1,0 +1,581 @@
+{
+ "intro": {
+  "320": {
+   "fontProof": {
+    "satoshi": 684,
+    "bogusFallback": 619.54,
+    "sansSerif": 672.38,
+    "satoshiIsDistinct": true,
+    "check400_24": true,
+    "check400_16": true,
+    "faces": [
+     "Playfair Display|400|normal|loaded",
+     "Poppins|500|normal|loaded",
+     "Satoshi|400|normal|loaded",
+     "Satoshi|500|normal|loaded",
+     "Satoshi|700|normal|unloaded"
+    ]
+   },
+   "computed": {
+    "fontFamily": "Satoshi, ui-sans-serif, system-ui, sans-serif",
+    "fontWeight": "400",
+    "fontSize": "16px",
+    "lineHeight": "20px",
+    "letterSpacing": "normal",
+    "wordSpacing": "0px",
+    "textAlign": "center",
+    "color": "rgb(44, 46, 68)",
+    "maxWidth": "774px",
+    "fontStretch": "100%",
+    "fontSynthesis": "weight style small-caps",
+    "textRendering": "auto"
+   },
+   "box": {
+    "width": 288,
+    "height": 0,
+    "x": 16,
+    "clientWidth": 288
+   },
+   "lineCountPass1": 9,
+   "lineCountPass2": 9,
+   "linesPass1": [
+    {
+     "w": 277
+    },
+    {
+     "w": 236
+    },
+    {
+     "w": 256
+    },
+    {
+     "w": 259
+    },
+    {
+     "w": 254
+    },
+    {
+     "w": 288
+    },
+    {
+     "w": 267
+    },
+    {
+     "w": 283
+    },
+    {
+     "w": 248
+    }
+   ],
+   "linesPass2": [
+    {
+     "w": 277
+    },
+    {
+     "w": 236
+    },
+    {
+     "w": 256
+    },
+    {
+     "w": 259
+    },
+    {
+     "w": 254
+    },
+    {
+     "w": 288
+    },
+    {
+     "w": 267
+    },
+    {
+     "w": 283
+    },
+    {
+     "w": 248
+    }
+   ],
+   "sumPass1": 2368,
+   "sumPass2": 2368,
+   "stable": true,
+   "singleLineAdvanceComputedFont": 2400,
+   "singleLineAdvanceSatoshi": 2400,
+   "text": "At Amara Care Center, wellbeing begins with attention to detail. Our newly renovated Haskell, NJ facility offers a calm, welcoming environment where residents receive skilled nursing care tailored to their needs. From the moment you arrive, the focus is on community, consistency, and a sense of reassurance for both residents and their families.",
+   "textLen": 346,
+   "hasNbsp": false,
+   "oddCharCodes": [],
+   "hasOncommunityTypo": false,
+   "hasOnCommunityCorrect": true,
+   "eyebrow": {
+    "text": "what sets us apart",
+    "color": "rgb(44, 46, 68)",
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "letterSpacing": "0.26px",
+    "textTransform": "lowercase"
+   },
+   "grid": {
+    "w": 288,
+    "h": 1450,
+    "x": 16,
+    "cards": [
+     470,
+     470,
+     470
+    ]
+   }
+  },
+  "393": {
+   "fontProof": {
+    "satoshi": 684,
+    "bogusFallback": 619.54,
+    "sansSerif": 672.38,
+    "satoshiIsDistinct": true,
+    "check400_24": true,
+    "check400_16": true,
+    "faces": [
+     "Playfair Display|400|normal|loaded",
+     "Poppins|500|normal|loaded",
+     "Satoshi|400|normal|loaded",
+     "Satoshi|500|normal|loaded",
+     "Satoshi|700|normal|unloaded"
+    ]
+   },
+   "computed": {
+    "fontFamily": "Satoshi, ui-sans-serif, system-ui, sans-serif",
+    "fontWeight": "400",
+    "fontSize": "16px",
+    "lineHeight": "20.0002px",
+    "letterSpacing": "normal",
+    "wordSpacing": "0px",
+    "textAlign": "center",
+    "color": "rgb(44, 46, 68)",
+    "maxWidth": "774px",
+    "fontStretch": "100%",
+    "fontSynthesis": "weight style small-caps",
+    "textRendering": "auto"
+   },
+   "box": {
+    "width": 361,
+    "height": 0,
+    "x": 16,
+    "clientWidth": 361
+   },
+   "lineCountPass1": 7,
+   "lineCountPass2": 7,
+   "linesPass1": [
+    {
+     "w": 313.6
+    },
+    {
+     "w": 357.6
+    },
+    {
+     "w": 314.9
+    },
+    {
+     "w": 359.1
+    },
+    {
+     "w": 332.7
+    },
+    {
+     "w": 355.2
+    },
+    {
+     "w": 338.2
+    }
+   ],
+   "linesPass2": [
+    {
+     "w": 313.6
+    },
+    {
+     "w": 357.6
+    },
+    {
+     "w": 314.9
+    },
+    {
+     "w": 359.1
+    },
+    {
+     "w": 332.7
+    },
+    {
+     "w": 355.2
+    },
+    {
+     "w": 338.2
+    }
+   ],
+   "sumPass1": 2371.3,
+   "sumPass2": 2371.3,
+   "stable": true,
+   "singleLineAdvanceComputedFont": 2397.8,
+   "singleLineAdvanceSatoshi": 2400,
+   "text": "At Amara Care Center, wellbeing begins with attention to detail. Our newly renovated Haskell, NJ facility offers a calm, welcoming environment where residents receive skilled nursing care tailored to their needs. From the moment you arrive, the focus is on community, consistency, and a sense of reassurance for both residents and their families.",
+   "textLen": 346,
+   "hasNbsp": false,
+   "oddCharCodes": [],
+   "hasOncommunityTypo": false,
+   "hasOnCommunityCorrect": true,
+   "eyebrow": {
+    "text": "what sets us apart",
+    "color": "rgb(44, 46, 68)",
+    "fontSize": "13.0029px",
+    "lineHeight": "18.0063px",
+    "letterSpacing": "0.260059px",
+    "textTransform": "lowercase"
+   },
+   "grid": {
+    "w": 361,
+    "h": 1450,
+    "x": 16,
+    "cards": [
+     470,
+     470,
+     470
+    ]
+   }
+  },
+  "768": {
+   "fontProof": {
+    "satoshi": 684,
+    "bogusFallback": 619.54,
+    "sansSerif": 672.38,
+    "satoshiIsDistinct": true,
+    "check400_24": true,
+    "check400_16": true,
+    "faces": [
+     "Playfair Display|400|normal|loaded",
+     "Poppins|500|normal|loaded",
+     "Satoshi|400|normal|loaded",
+     "Satoshi|500|normal|loaded",
+     "Satoshi|700|normal|unloaded"
+    ]
+   },
+   "computed": {
+    "fontFamily": "Satoshi, ui-sans-serif, system-ui, sans-serif",
+    "fontWeight": "400",
+    "fontSize": "18.8651px",
+    "lineHeight": "24.298px",
+    "letterSpacing": "normal",
+    "wordSpacing": "0px",
+    "textAlign": "center",
+    "color": "rgb(44, 46, 68)",
+    "maxWidth": "774px",
+    "fontStretch": "100%",
+    "fontSynthesis": "weight style small-caps",
+    "textRendering": "auto"
+   },
+   "box": {
+    "width": 690.2,
+    "height": 0,
+    "x": 38.9,
+    "clientWidth": 690
+   },
+   "lineCountPass1": 5,
+   "lineCountPass2": 5,
+   "linesPass1": [
+    {
+     "w": 626
+    },
+    {
+     "w": 623
+    },
+    {
+     "w": 690
+    },
+    {
+     "w": 648
+    },
+    {
+     "w": 273
+    }
+   ],
+   "linesPass2": [
+    {
+     "w": 626
+    },
+    {
+     "w": 623
+    },
+    {
+     "w": 690
+    },
+    {
+     "w": 648
+    },
+    {
+     "w": 273
+    }
+   ],
+   "sumPass1": 2860,
+   "sumPass2": 2860,
+   "stable": true,
+   "singleLineAdvanceComputedFont": 2880,
+   "singleLineAdvanceSatoshi": 2880,
+   "text": "At Amara Care Center, wellbeing begins with attention to detail. Our newly renovated Haskell, NJ facility offers a calm, welcoming environment where residents receive skilled nursing care tailored to their needs. From the moment you arrive, the focus is on community, consistency, and a sense of reassurance for both residents and their families.",
+   "textLen": 346,
+   "hasNbsp": false,
+   "oddCharCodes": [],
+   "hasOncommunityTypo": false,
+   "hasOnCommunityCorrect": true,
+   "eyebrow": {
+    "text": "what sets us apart",
+    "color": "rgb(44, 46, 68)",
+    "fontSize": "13.3599px",
+    "lineHeight": "18.7206px",
+    "letterSpacing": "0.267199px",
+    "textTransform": "lowercase"
+   },
+   "grid": {
+    "w": 690,
+    "h": 960,
+    "x": 39,
+    "cards": [
+     470,
+     470,
+     470
+    ]
+   }
+  },
+  "1024": {
+   "fontProof": {
+    "satoshi": 684,
+    "bogusFallback": 619.54,
+    "sansSerif": 672.38,
+    "satoshiIsDistinct": true,
+    "check400_24": true,
+    "check400_16": true,
+    "faces": [
+     "Playfair Display|400|normal|loaded",
+     "Poppins|500|normal|loaded",
+     "Satoshi|400|normal|loaded",
+     "Satoshi|500|normal|loaded",
+     "Satoshi|700|normal|unloaded"
+    ]
+   },
+   "computed": {
+    "fontFamily": "Satoshi, ui-sans-serif, system-ui, sans-serif",
+    "fontWeight": "400",
+    "fontSize": "20.8212px",
+    "lineHeight": "27.2321px",
+    "letterSpacing": "normal",
+    "wordSpacing": "0px",
+    "textAlign": "center",
+    "color": "rgb(44, 46, 68)",
+    "maxWidth": "774px",
+    "fontStretch": "100%",
+    "fontSynthesis": "weight style small-caps",
+    "textRendering": "auto"
+   },
+   "box": {
+    "width": 774,
+    "height": 0,
+    "x": 125,
+    "clientWidth": 774
+   },
+   "lineCountPass1": 5,
+   "lineCountPass2": 5,
+   "linesPass1": [
+    {
+     "w": 687
+    },
+    {
+     "w": 692
+    },
+    {
+     "w": 764
+    },
+    {
+     "w": 767
+    },
+    {
+     "w": 251
+    }
+   ],
+   "linesPass2": [
+    {
+     "w": 687
+    },
+    {
+     "w": 692
+    },
+    {
+     "w": 764
+    },
+    {
+     "w": 767
+    },
+    {
+     "w": 251
+    }
+   ],
+   "sumPass1": 3161,
+   "sumPass2": 3161,
+   "stable": true,
+   "singleLineAdvanceComputedFont": 3185,
+   "singleLineAdvanceSatoshi": 3185,
+   "text": "At Amara Care Center, wellbeing begins with attention to detail. Our newly renovated Haskell, NJ facility offers a calm, welcoming environment where residents receive skilled nursing care tailored to their needs. From the moment you arrive, the focus is on community, consistency, and a sense of reassurance for both residents and their families.",
+   "textLen": 346,
+   "hasNbsp": false,
+   "oddCharCodes": [],
+   "hasOncommunityTypo": false,
+   "hasOnCommunityCorrect": true,
+   "eyebrow": {
+    "text": "what sets us apart",
+    "color": "rgb(44, 46, 68)",
+    "fontSize": "13.6036px",
+    "lineHeight": "19.2083px",
+    "letterSpacing": "0.272073px",
+    "textTransform": "lowercase"
+   },
+   "grid": {
+    "w": 915,
+    "h": 460,
+    "x": 55,
+    "cards": [
+     460,
+     460,
+     460
+    ]
+   }
+  },
+  "1440": {
+   "fontProof": {
+    "satoshi": 684,
+    "bogusFallback": 619.54,
+    "sansSerif": 672.38,
+    "satoshiIsDistinct": true,
+    "check400_24": true,
+    "check400_16": true,
+    "faces": [
+     "Playfair Display|400|normal|loaded",
+     "Poppins|500|normal|loaded",
+     "Satoshi|400|normal|loaded",
+     "Satoshi|500|normal|loaded",
+     "Satoshi|700|normal|unloaded"
+    ]
+   },
+   "computed": {
+    "fontFamily": "Satoshi, ui-sans-serif, system-ui, sans-serif",
+    "fontWeight": "400",
+    "fontSize": "23.9998px",
+    "lineHeight": "31.9998px",
+    "letterSpacing": "normal",
+    "wordSpacing": "0px",
+    "textAlign": "center",
+    "color": "rgb(44, 46, 68)",
+    "maxWidth": "774px",
+    "fontStretch": "100%",
+    "fontSynthesis": "weight style small-caps",
+    "textRendering": "auto"
+   },
+   "box": {
+    "width": 774,
+    "height": 0,
+    "x": 333,
+    "clientWidth": 774
+   },
+   "lineCountPass1": 5,
+   "lineCountPass2": 5,
+   "linesPass1": [
+    {
+     "w": 712
+    },
+    {
+     "w": 772.8
+    },
+    {
+     "w": 755.4
+    },
+    {
+     "w": 727.2
+    },
+    {
+     "w": 600.4
+    }
+   ],
+   "linesPass2": [
+    {
+     "w": 712
+    },
+    {
+     "w": 772.8
+    },
+    {
+     "w": 755.4
+    },
+    {
+     "w": 727.2
+    },
+    {
+     "w": 600.4
+    }
+   ],
+   "sumPass1": 3567.8,
+   "sumPass2": 3567.8,
+   "stable": true,
+   "singleLineAdvanceComputedFont": 3596.68,
+   "singleLineAdvanceSatoshi": 3709,
+   "text": "At Amara Care Center, wellbeing begins with attention to detail. Our newly renovated Haskell, NJ facility offers a calm, welcoming environment where residents receive skilled nursing care tailored to their needs. From the moment you arrive, the focus is on community, consistency, and a sense of reassurance for both residents and their families.",
+   "textLen": 346,
+   "hasNbsp": false,
+   "oddCharCodes": [],
+   "hasOncommunityTypo": false,
+   "hasOnCommunityCorrect": true,
+   "eyebrow": {
+    "text": "what sets us apart",
+    "color": "rgb(44, 46, 68)",
+    "fontSize": "13.9997px",
+    "lineHeight": "20px",
+    "letterSpacing": "0.279994px",
+    "textTransform": "lowercase"
+   },
+   "grid": {
+    "w": 1280,
+    "h": 460,
+    "x": 80,
+    "cards": [
+     460,
+     460,
+     460
+    ]
+   }
+  }
+ },
+ "eyebrows_other_routes": {
+  "/about": {
+   "text": "who we are",
+   "color": "rgb(76, 82, 103)",
+   "fontSize": "13.9997px"
+  },
+  "/services": {
+   "text": "services overview",
+   "color": "rgb(76, 82, 103)",
+   "fontSize": "13.9997px"
+  },
+  "/amenities": {
+   "text": "admissions",
+   "color": "rgb(76, 82, 103)",
+   "fontSize": "13.9997px"
+  },
+  "/careers": {
+   "text": "why Amara",
+   "color": "rgb(76, 82, 103)",
+   "fontSize": "13.9997px"
+  },
+  "/contact": {
+   "text": "admissions",
+   "color": "rgb(76, 82, 103)",
+   "fontSize": "13.9997px"
+  }
+ },
+ "overflow_failures": [],
+ "overflow_checks_run": 45,
+ "console_errors": [],
+ "failed_requests": []
+}
